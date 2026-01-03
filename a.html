@@ -1,0 +1,17 @@
+<html>
+<body>
+    <p id="i1"></p>
+    <script>
+        function disp(n) {
+            document.getElementById("i1").innerHTML = n;
+        }
+
+        async function add(a, b) {
+            let c = await Promise.resolve(a + b);
+            disp(c);
+        }
+
+        add(3, 40);
+    </script>
+</body>
+</html>
